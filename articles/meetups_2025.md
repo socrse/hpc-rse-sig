@@ -1,3 +1,9 @@
+---
+layout: default
+title: "HPC RSE SIG Meet-ups 2025"
+description: "Talks and discussions from the HPC RSE SIG's 2025 online meet-up, Durham HPC Days meet-up and RSECon25 Birds of a Feather session."
+---
+
 # HPC RSE SIG Meet-ups 2025
 
 ## Online Meet-up May 19
@@ -137,9 +143,8 @@ This panel presented an interesting discussion with a lot of questions and the a
 
 This presentation is an invitation for further collaboration between the reasonable performance computing [RPC SIG](https://sig-rpc.github.io/) and the HPC RSE SIG.
 The issue of researchers not considering performance and efficiency was stated and that there is a lot of low-hanging fruit to optimise and profile their code.
-After outlining the situation a demonstration of the carpentries styled course on profiling and optimising python code was shown (https://carpentries-incubator.github.io/pando-python/). 
+After outlining the situation a demonstration of the carpentries styled course on profiling and optimising python code was shown (https://carpentries-incubator.github.io/pando-python/).
 The presentation ended with a call for collaboration on both the course material and the RPC SIG.
-
 
 ### Sara Villa: [Open communities as an essential part of upskilling and training development](https://docs.google.com/presentation/d/1c55gGoWgxzE2TxbsATilY_RSlW8P8FufPMuIcVlw8Ec/edit?usp=sharing)
 
