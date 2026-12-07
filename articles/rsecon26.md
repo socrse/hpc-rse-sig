@@ -29,7 +29,7 @@ Below are the summary notes of the various breakout discussions.
 - Agreed that sometimes slight changes will need to be made to the training material
    - Differences in HPC systems
    - Need resources to be easy to edit for different presenters
-- Make everyone aware of all the different trainig resources:
+- Make everyone aware of all the different training resources:
    - Direct - [dRTP skills framework](https://directframework.com/)
    - Evita - are trying to provide a unified training infrastructure across [EuroHPC systems](https://www.evitahpc.eu/) and a [hpc portal](https://hpc-portal.eu/)
    - [SHAREing training](https://shareing-dri.github.io/training/)
@@ -57,8 +57,8 @@ Below are the summary notes of the various breakout discussions.
 - Stricter limits to get onto ernegery intensive hardware
 - Discussion about underclocking or even powering off nodes
    - Potential trade offs with embedded carbon
-- Power density is going up, so to maintint he same capacity then power usage wil go through the roof
-- Change scheudling algorithms to be tied to power generation, or have differnet projects have differnt weights based on what is being researched
+- Power density is going up, so to maintint he same capacity then power usage will go through the roof
+- Change scheduling algorithms to be tied to power generation, or have differenet projects have different weights based on what is being researched
 - Lots of good ideas but limnited RIE straff to implement this
 - Energy mix, should hpc sites have mandatory on site renewables, should they be located near green power eg scotland or york have a machine aborad next to hydro
    - Could we make researchers power the hpc on stationary bikes

@@ -123,7 +123,7 @@ The SIG committee will read and follow the Society’s EDI policy, and ensure th
 
 The Society has an EDI team that are able to liaise and advise the SIG committee as needed, they can be contacted at edia@society-rse.org.
 
-When organising events, we will aim to select one person from the Steering Group to be responsible for ensuring EDI considerations feed into the full planning process and will be considered throughout the event as well as in the retrospect eveluation.
+When organising events, we will aim to select one person from the Steering Group to be responsible for ensuring EDI considerations feed into the full planning process and will be considered throughout the event as well as in the retrospect evaluation.
 
 ## The Environment and Sustainability
 

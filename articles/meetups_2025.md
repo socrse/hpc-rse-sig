@@ -19,7 +19,7 @@ We had a range of interesting talks from the HPC RSE community:
 [presentation](https://docs.google.com/presentation/d/11Gf0vOFh4GKP9rFxEjzTe9TM08WPHF4E/edit?usp=drive_link&ouid=117268427484378159786&rtpof=true&sd=true)
 In this talk, Mashy green talked about their experiences working with custom abstractions on accelerator offloading.
 As a HPC RSE, it is good to be aware of the pros and cons of different software options for offloading, from native languages like CUDA and HIP to third party libraries such as Kokkos and Raja.
-Developing and maintaing your own custom framework within a codebase is a major effort but it can pay off if you really need to fine tune the performance and abstraction balance for a specific codebase.
+Developing and maintaining your own custom framework within a codebase is a major effort but it can pay off if you really need to fine tune the performance and abstraction balance for a specific codebase.
 
 ### FRIDGE: A shared responsibility model for deploying Trusted Research Environments on High Performance Compute systems; Martin O’Reilly, The Alan Turing Institute
 [presentation](https://drive.google.com/file/d/1Vf8W8923u_0tHhUE6gqzFuGgWnLgSyS8/view?usp=drive_link)
@@ -29,7 +29,7 @@ These were followed by a group discussion on what the HPC RSE community would li
 
 ## In-person Meet-up at Durham HPC Days, June 5
 
-At the Durham HPC Days, which traditionally happen in Durham in the week preceeding ISC, we had a session blocked to meet-up in person.
+At the Durham HPC Days, which traditionally happen in Durham in the week preceding ISC, we had a session blocked to meet-up in person.
 Although a lot of HPC RSEs were torn between this session and the session on Benchmarking, which ran in parallel, we still had a good group of people in the room.
 Some of them were new to the HPC RSE SIG and heard for the first time about what we do and how we are related to the RSE Society and the HPC SIG.
 
@@ -58,7 +58,7 @@ We should join teams, where appropriate, and become a "we".
 - Positive: Places like the MetOffice have proper career progression without the requirement to publish and with a proper skills framework, and even level 6 apprenticeships - this would make a great case study.
 The RSE movement has been quite successful over the past >10 years.
 The relationship with IT can work well, and many RSE teams at universities do "sales pitches" to research departments, and/or use training to get a "foot in the door".
-People also get writting into grants (or even become Co-I), and mobility between universities/groups is reasonably good.
+People also get writing into grants (or even become Co-I), and mobility between universities/groups is reasonably good.
 - Negative: The university model with its academic tenure track and values does not fit well for most RSEs - what would be the "professor level" for an RSE?
 There is still a lot of push-back when RSEs want to lead on grants (often they are not included in the grant writing process), and at many universities, RSEs are pushed into professional services - which, again, is often not a good fit. 
 For career progression, in most places, you have to apply for a new position.
