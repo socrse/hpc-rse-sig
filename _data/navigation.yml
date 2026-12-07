@@ -1,0 +1,11 @@
+# Main navigation shown in the site header (see _layouts/default.html).
+# `section` (optional) highlights the item for any page whose URL contains it.
+- title: Home
+  url: /
+- title: Events
+  url: /events.html
+- title: Blog
+  url: /blog.html
+  section: /articles/
+- title: Terms of Reference
+  url: /tor.html

@@ -1,8 +1,14 @@
+---
+layout: default
+title: Events
+description: Upcoming and past HPC RSE SIG events, from online meet-ups to our annual meeting at RSECon.
+---
+
 # Events
 
 ## Upcoming
 
-
+No upcoming events are scheduled yet. Join `#hpc-rse-sig` on [RSE Slack](https://society-rse.org/join-us/) or [email us](mailto:hpc-rse-sig@society-rse.org) to hear about new events first.
 
 ## Past
 
