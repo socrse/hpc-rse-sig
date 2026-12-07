@@ -10,6 +10,8 @@ While the HPC RSE SIG is based in and focused on the UK HPC community, we welcom
 
 ## Join us!
 
+The HPC RSE SIG is a group recognised and supported by the [Society of Research Software Engineering](https://society-rse.org/)
+
 [Join #hpc-rse-sig on RSE Slack](https://society-rse.org/join-us/){: .btn .btn-primary}
 [Email hpc-rse-sig@society-rse.org](mailto:hpc-rse-sig@society-rse.org){: .btn}
 
